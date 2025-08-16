@@ -1,1 +1,8 @@
 
+
+firebaseServiceAccount*.json
+*.env
+firebaseServiceAccountCosmetics*.json
+firebaseServiceAccountCosmetics2*.json
+firebaseServiceAccountPerfumes*.json
+firebaseServiceAccountElectronics*.json
